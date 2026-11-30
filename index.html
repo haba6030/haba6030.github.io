@@ -14,6 +14,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta name="description" content="Jinil Kim — Computational Cognitive Psychology, Bayesian & RL-based modeling, EEG/fMRI/digital phenotype data." />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <script>
+    // Apply the saved theme before the page is drawn; without one, follow the system
+    try {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'dark' || saved === 'light') document.documentElement.dataset.theme = saved;
+    } catch (e) {}
+  </script>
   <style>
     :root{
       --bg:#f6f7fb; --text:#1f2937; --muted:#6b7280; --brand:#0b3a75; --brand-2:#0f5ea8; --card:#ffffff;
@@ -21,11 +28,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       color-scheme: light dark;
     }
     @media (prefers-color-scheme: dark) {
-      :root{
+      :root:not([data-theme="light"]){
         --bg:#121820; --text:#e4e9f0; --muted:#a3afbd; --brand:#a9cff7; --brand-2:#7db8f0; --card:#1b242f;
         --line:#2c3744; --chip-bg:#1c2c3f; --chip-line:#34506e; --filter-line:#3b5069; --pressed:#1d5fa3;
       }
     }
+    :root[data-theme="dark"]{
+      --bg:#121820; --text:#e4e9f0; --muted:#a3afbd; --brand:#a9cff7; --brand-2:#7db8f0; --card:#1b242f;
+      --line:#2c3744; --chip-bg:#1c2c3f; --chip-line:#34506e; --filter-line:#3b5069; --pressed:#1d5fa3;
+      color-scheme: dark;
+    }
+    :root[data-theme="light"]{color-scheme: light}
     *{box-sizing:border-box}
     body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Apple SD Gothic Neo,Noto Sans KR,Helvetica,Arial,sans-serif; background:var(--bg); color:var(--text); margin:0}
     a{color:var(--brand-2); text-decoration:none}
@@ -40,6 +53,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     }
 
     .content {
+      position: relative;
       margin-left: var(--sidebar-w);
     }
 
@@ -159,9 +173,29 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     .sidebar a:focus-visible,
     .menu-toggle:focus-visible,
+    .theme-toggle:focus-visible,
     .banner a:focus-visible {
       outline: 2px solid #7db8f0;
       outline-offset: -2px;
+    }
+
+    .theme-toggle {
+      position: absolute;
+      top: 0.75rem;
+      right: 0.75rem;
+      z-index: 12;
+      width: 44px;
+      height: 44px;
+      border: none;
+      border-radius: 8px;
+      background: none;
+      color: #fff;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    .theme-toggle:hover {
+      background: rgba(255,255,255,.15);
     }
 
     /* Mobile bar with the menu button (hidden on wide screens) */
@@ -618,6 +652,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         font-weight: 700;
       }
 
+      .theme-toggle {
+        position: fixed;
+        top: 4px;
+        right: 0.5rem;
+      }
+
       .menu-toggle {
         width: 44px;
         height: 44px;
@@ -724,6 +764,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- Right Content Area -->
     <div class="content">
+      <button type="button" class="theme-toggle" hidden><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
       <div class="mobile-bar">
         <button type="button" class="menu-toggle" aria-label="Menu" aria-controls="sidebar" aria-expanded="false"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
         <span>Jinil Kim</span>
@@ -757,9 +798,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <p>I am looking for a <strong>Ph.D. position</strong> in Computational Neuroscience. My research aims to uncover the computational <strong>principles</strong> linking neural activity and behavior, in three directions:</p>
 
           <ul class="interest-list">
-            <li><strong>Computational Neuroscience</strong>: I aim to understand how the brain represents information, how people reach decisions, and how the two are connected. To link them, I plan to build models that identify the <strong>latent structure</strong> shared by neural activity and behavior (<a href="#pub-color">ICML-W'26</a>).</li>
-            <li><strong>NeuroAI and AI for Neuroscience</strong>: I ask which of these principles humans and artificial systems have in common, and aim to use them to build more efficient and adaptive AI. Such models can in turn generate testable hypotheses about human cognition (<a href="#pub-relevance">NeurIPS-W'26</a>, <a href="#pub-scairl">arXiv'26</a>).</li>
-            <li><strong>Computational Psychiatry</strong>: As a practical application of these principles and models, I aim to explain how individuals differ in perception and decision-making, and to develop personalized interventions that improve well-being (<a href="#pub-color">ICML-W'26</a>, <a href="#pub-scairl">arXiv'26</a>, <a href="#pub-tddm">PsyArXiv'26</a>).</li>
+            <li><strong>Computational Neuroscience</strong>: I aim to understand how the brain represents information, how people reach decisions, and how the two are connected. To link them, I plan to build models that identify the <strong>latent structure</strong> shared by neural activity and behavior.</li>
+            <li><strong>NeuroAI and AI for Neuroscience</strong>: I ask which of these principles humans and artificial systems have in common, and aim to use them to build more efficient and adaptive AI. Such models can in turn generate testable hypotheses about human cognition.</li>
+            <li><strong>Computational Psychiatry</strong>: As a practical application of these principles and models, I aim to explain how individuals differ in perception and decision-making, and to develop personalized interventions that improve well-being.</li>
           </ul>
         </section>
 
@@ -1074,6 +1115,29 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     window.addEventListener('resize', updateActive);
     updateActive();
 
+    // Day / night switch
+    const themeToggle = document.querySelector('.theme-toggle');
+    const systemDark = window.matchMedia('(prefers-color-scheme: dark)');
+    function isDark() {
+      const theme = document.documentElement.dataset.theme;
+      return theme ? theme === 'dark' : systemDark.matches;
+    }
+    function updateThemeToggle() {
+      const label = isDark() ? 'Switch to day mode' : 'Switch to night mode';
+      themeToggle.firstElementChild.className = `fa-solid ${isDark() ? 'fa-sun' : 'fa-moon'}`;
+      themeToggle.title = label;
+      themeToggle.setAttribute('aria-label', label);
+    }
+    themeToggle.addEventListener('click', () => {
+      const next = isDark() ? 'light' : 'dark';
+      document.documentElement.dataset.theme = next;
+      try { localStorage.setItem('theme', next); } catch (e) {}
+      updateThemeToggle();
+    });
+    systemDark.addEventListener('change', updateThemeToggle);
+    themeToggle.hidden = false;
+    updateThemeToggle();
+
     // Mobile menu
     const menuToggle = document.querySelector('.menu-toggle');
     function setMenu(open) {
@@ -1138,11 +1202,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     }
     filterBar.hidden = false;
     filterButtons.forEach(b => b.addEventListener('click', () => setFilter(b.dataset.filter)));
-    // Links to a paper from the interests list must reach it even when it is filtered out
-    document.querySelectorAll('.interest-list a').forEach(link => link.addEventListener('click', () => {
-      setFilter('all');
-      setPoints(document.querySelector(link.getAttribute('href')), true);
-    }));
     setFilter('all');
   </script>
 </body>
