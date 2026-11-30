@@ -335,6 +335,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       border-bottom: none;
     }
 
+    /* Scholarships & Honors: compact one-line rows */
+    #honors .grid {
+      gap: 0;
+    }
+
+    #honors .card {
+      padding: 0.35rem 0.1rem;
+    }
+
+    #honors .row {
+      row-gap: 0;
+    }
+
+    .amount {
+      color: var(--muted);
+      font-size: 0.85rem;
+      white-space: nowrap;
+    }
+
     /* Publication rows: representative figure on the left, entry on the right */
     .pub-entry {
       display: grid;
@@ -1013,20 +1032,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h3 class="subsection" id="scholarships">Scholarships &amp; Fellowships</h3>
           <div class="grid">
             <div class="card">
-              <div class="row"><div class="title">KOSAF Humanity 100 Years Undergraduate Scholarship</div><div class="subtle">Mar 2025 – Jul 2026</div></div>
-              <div class="subtle">Amount: $12,500</div>
+              <div class="row"><div><span class="title">KOSAF Humanity 100 Years Undergraduate Scholarship</span> <span class="amount">($12,500)</span></div><div class="subtle">Mar 2025 – Jul 2026</div></div>
             </div>
             <div class="card">
-              <div class="row"><div class="title">SNU Undergraduate Research Grant</div><div class="subtle">Apr 2025</div></div>
-              <div class="subtle">Amount: $3,500</div>
+              <div class="row"><div><span class="title">SNU Undergraduate Research Grant</span> <span class="amount">($3,500)</span></div><div class="subtle">Apr 2025</div></div>
             </div>
             <div class="card">
-              <div class="row"><div class="title">The University of Hong Kong Foundation for Educational Development and Research Scholarship</div><div class="subtle">Jun 2025 – Aug 2025</div></div>
-              <div class="subtle">Amount: $1,300</div>
+              <div class="row"><div><span class="title">The University of Hong Kong Foundation for Educational Development and Research Scholarship</span> <span class="amount">($1,300)</span></div><div class="subtle">Jun 2025 – Aug 2025</div></div>
             </div>
             <div class="card">
-              <div class="row"><div class="title">Superior Academic Performance Scholarship</div><div class="subtle">Mar 2022, 2023; Sep 2022</div></div>
-              <div class="subtle">Amount: $1,650 each</div>
+              <div class="row"><div><span class="title">Superior Academic Performance Scholarship</span> <span class="amount">($1,650 each)</span></div><div class="subtle">Mar 2022, 2023; Sep 2022</div></div>
             </div>
           </div>
 
