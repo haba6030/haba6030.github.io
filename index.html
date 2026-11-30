@@ -121,16 +121,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       list-style: none;
       display: flex;
       justify-content: center;
-      gap: 0.4rem;
+      gap: 0.15rem;
       margin: 0;
-      padding: 1.5rem 1rem;
+      padding: 1.5rem 0.75rem;
     }
 
     .sidebar-links a {
       display: flex;
       align-items: center;
       justify-content: center;
-      width: 44px;
+      width: 42px;
       height: 44px;
       border-radius: 8px;
       color: #fff;
@@ -144,7 +144,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       text-decoration: none;
     }
 
-    .sidebar-links .cv-mark {
+    .cv-mark {
       font-size: 1.05rem;
       font-weight: 800;
     }
@@ -209,6 +209,34 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       color: #fff;
       text-decoration: underline;
       text-underline-offset: 3px;
+    }
+
+    .banner-links {
+      list-style: none;
+      display: flex;
+      gap: 0.2rem;
+      margin: 0.35rem 0 0 -0.6rem;
+      padding: 0;
+    }
+
+    .banner .banner-links a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 40px;
+      border-radius: 8px;
+      font-size: 1.3rem;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .banner .banner-links a:hover {
+      background: rgba(255,255,255,.15);
+    }
+
+    .banner .banner-links .cv-mark {
+      font-size: 1.05rem;
     }
 
     .banner-email i {
@@ -476,6 +504,93 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       font-weight: 600;
     }
 
+    .interest-list {
+      margin: 0.6rem 0 0;
+      padding-left: 1.2rem;
+    }
+
+    .interest-list li {
+      margin: 0.45rem 0;
+      line-height: 1.45;
+    }
+
+    .pub-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 0 0 1.3rem;
+    }
+
+    .pub-filters[hidden],
+    .pub-group[hidden],
+    .pub-entry[hidden],
+    .pub-points[hidden],
+    .pub-points li[hidden],
+    .pub-more[hidden] {
+      display: none;
+    }
+
+    .pub-filter {
+      min-height: 36px;
+      padding: 0.3rem 0.85rem;
+      border: 1px solid #c3d5ea;
+      border-radius: 999px;
+      background: #fff;
+      color: var(--brand);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .pub-filter:hover {
+      background: #eef4fb;
+    }
+
+    .pub-filter[aria-pressed="true"] {
+      background: var(--brand);
+      border-color: var(--brand);
+      color: #fff;
+    }
+
+    .pub-more {
+      margin-top: 0.3rem;
+      padding: 0.2rem 0;
+      border: none;
+      background: none;
+      color: var(--brand-2);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .pub-more:hover {
+      text-decoration: underline;
+    }
+
+    .pub-areas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .pub-points {
+      margin: 0.45rem 0 0;
+      padding-left: 1.1rem;
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .pub-points li {
+      margin: 0.2rem 0;
+    }
+
+    .pub-entry {
+      scroll-margin-top: 68px;
+    }
+
     @media (max-width: 960px) {
       .content {
         margin-left: 0;
@@ -584,7 +699,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <li><a href="#publications"><i class="fa-solid fa-book" aria-hidden="true"></i><span>Publications</span></a></li>
           <li><a href="#experiences"><i class="fa-solid fa-flask" aria-hidden="true"></i><span>Research Experiences</span></a></li>
           <li><a href="#honors"><i class="fa-solid fa-trophy" aria-hidden="true"></i><span>Scholarships &amp; Honors</span></a></li>
-          <li><a href="#teaching"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i><span>Teaching</span></a></li>
+          <li><a href="#services"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i><span>Services</span></a></li>
         </ul>
       </nav>
 
@@ -592,6 +707,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><a href="CV/main.pdf" aria-label="CV (PDF)" title="CV (PDF)" target="_blank" rel="noopener"><span class="cv-mark" aria-hidden="true">CV</span></a></li>
         <li><a href="mailto:haba6030@snu.ac.kr" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a></li>
         <li><a href="https://x.com/JinilKim456325" aria-label="X" title="X" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></li>
+        <li><a href="https://scholar.google.com/citations?user=G5um5B0AAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar" target="_blank" rel="noopener"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a></li>
         <li><a href="https://github.com/haba6030" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
         <li><a href="https://linkedin.com/in/jinilkimpotato" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
       </ul>
@@ -614,6 +730,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <p>Undergraduate Student</p>
             <p>Seoul National University</p>
             <p class="banner-email"><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:haba6030@snu.ac.kr">haba6030@snu.ac.kr</a></p>
+            <ul class="banner-links">
+              <li><a href="CV/main.pdf" aria-label="CV (PDF)" title="CV (PDF)" target="_blank" rel="noopener"><span class="cv-mark" aria-hidden="true">CV</span></a></li>
+              <li><a href="https://scholar.google.com/citations?user=G5um5B0AAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar" target="_blank" rel="noopener"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i></a></li>
+              <li><a href="https://github.com/haba6030" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-hidden="true"></i></a></li>
+              <li><a href="https://linkedin.com/in/jinilkimpotato" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></li>
+            </ul>
           </div>
         </div>
       </section>
@@ -624,7 +746,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h2>About Me</h2>
           <p>Hi! I'm an undergraduate student at <a href="http://en.snu.ac.kr/" target="_blank" rel="noopener">Seoul National University</a>, pursuing <strong>triple majors</strong> in Linguistics, Psychology, and Computer Science. I am currently working as a Research Assistant under <a href="https://www.connectomelab.com/" target="_blank" rel="noopener">Jiook Cha</a> and <a href="https://ccs-lab.github.io/" target="_blank" rel="noopener">Woo-Young Ahn</a>. I also worked as a visiting researcher under <a href="https://psychology.hku.hk/people/yuanwei_yao/" target="_blank" rel="noopener">Yuan-Wei Yao</a> at the University of Hong Kong.</p>
 
-          <p>I am looking for a <strong>Ph.D. position</strong> in Computational Neuroscience. My research interest is in identifying the <strong>principles</strong> linking behavior and neural activity by identifying the <strong>latent structure</strong> they share. I aim to use these principles both to better understand brain and cognition through computational models and to build more human-inspired AI systems.</p>
+          <p>I am looking for a <strong>Ph.D. position</strong> in Computational Neuroscience. My research aims to uncover the computational <strong>principles</strong> linking neural activity and behavior, in three directions:</p>
+
+          <ul class="interest-list">
+            <li><strong>Computational Neuroscience</strong>: I aim to understand how the brain represents information, how people reach decisions, and how the two are connected. To link them, I plan to build models that identify the <strong>latent structure</strong> shared by neural activity and behavior (<a href="#pub-color">ICML-W'26</a>).</li>
+            <li><strong>NeuroAI and AI for Neuroscience</strong>: I ask which of these principles humans and artificial systems have in common, and aim to use them to build more efficient and adaptive AI. Such models can in turn generate testable hypotheses about human cognition (<a href="#pub-relevance">NeurIPS-W'26</a>, <a href="#pub-scairl">arXiv'26</a>).</li>
+            <li><strong>Computational Psychiatry</strong>: As a practical application of these principles and models, I aim to explain how individuals differ in perception and decision-making, and to develop personalized interventions that improve well-being (<a href="#pub-color">ICML-W'26</a>, <a href="#pub-scairl">arXiv'26</a>, <a href="#pub-tddm">PsyArXiv'26</a>).</li>
+          </ul>
         </section>
 
         <!-- Education -->
@@ -686,94 +814,107 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h2>Publications</h2>
           <p class="subtle" style="margin-top:-0.4rem; font-size:0.9rem">Sole first author on all listed work.</p>
 
+          <div class="pub-filters" role="group" aria-label="Filter publications by research area" hidden>
+            <button type="button" class="pub-filter" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="pub-filter" data-filter="cn" aria-pressed="false">Computational Neuroscience</button>
+            <button type="button" class="pub-filter" data-filter="na" aria-pressed="false">NeuroAI &amp; AI for Neuroscience</button>
+            <button type="button" class="pub-filter" data-filter="cp" aria-pressed="false">Computational Psychiatry</button>
+          </div>
+
           <div class="pub-group">
             <div class="pub-group-title">Workshop Papers</div>
 
-            <div class="pub-entry">
+            <div class="pub-entry" id="pub-relevance" data-areas="na">
               <div class="pub-figure">
                 <a href="images/conjunction-relevance.png" target="_blank"><img src="images/conjunction-relevance.png" alt="Conversational relevance and the conjunction fallacy in language models" /></a>
               </div>
               <div class="pub-body">
                 <div class="pub-title">Conversational relevance in the conjunction fallacy is represented independently in language models</div>
+                <div class="pub-areas"><span class="pub-tag">NeuroAI &amp; AI for Neuroscience</span></div>
                 <div class="pub-authors"><strong>Jinil Kim</strong>, Jaejun Ryu</div>
                 <div class="pub-venue"><em>NeurIPS 2026 Workshop on Linguistic Principles for Foundation Models (LP4FM)</em>, Sydney, Australia. 2026.
                   [<a href="https://openreview.net/forum?id=aVWJk84zeg" target="_blank" rel="noopener">paper</a>]
                 </div>
+                <ul class="pub-points">
+                  <li data-area="na">LLMs show a human-like fallacy with an independent effect of relevance, tested by probing and steering.</li>
+                </ul>
               </div>
             </div>
 
-            <div class="pub-entry">
+            <div class="pub-entry" id="pub-color" data-areas="cn cp">
               <div class="pub-figure">
                 <a href="colorblind_ICML/figures/fig1_pipeline_revise.png" target="_blank"><img src="colorblind_ICML/figures/fig1_pipeline_revise.png" alt="Pipeline for inferring individualized color-vision distortions from fMRI" /></a>
               </div>
               <div class="pub-body">
                 <div class="pub-title">Inferring Individualized Color-Vision Distortions from fMRI Hue-Representation Geometry</div>
+                <div class="pub-areas"><span class="pub-tag">Computational Neuroscience</span> <span class="pub-tag">Computational Psychiatry</span></div>
                 <div class="pub-authors"><strong>Jinil Kim</strong>, Albert Minkue Cho, Jungwoo Seo, Jiook Cha</div>
                 <div class="pub-venue"><em>ICML 2026 Workshop on Structured Data for Health (SD4H)</em>, Seoul, Korea. 2026.
                   [<a href="https://openreview.net/forum?id=YSptfeekLI" target="_blank" rel="noopener">paper</a>],
                   [<a href="colorblind_ICML/poster_ICML_0704.pdf" target="_blank" rel="noopener">poster</a>],
                   [<a href="colorblind_ICML/" target="_blank" rel="noopener">project page</a>]
                 </div>
+                <div class="pub-venue">This work was also presented at the <em>OHBM 2026 Annual Meeting</em> (Bordeaux, France).</div>
+                <div class="pub-venue">In preparation for journal submission, titled "Preserved categorical identification with impaired hue interpolation in color vision deficiency motivates a cortically derived correction filter."</div>
+                <ul class="pub-points">
+                  <li data-area="cn">fMRI decoding and SRM showed preserved hue categories but distorted hue geometry in color vision deficiency.</li>
+                  <li data-area="cp">A personalized color filter could be proposed by inverting a cortical distortion model fit to each individual.</li>
+                </ul>
               </div>
             </div>
           </div>
 
           <div class="pub-group">
-            <div class="pub-group-title">Under Review</div>
+            <div class="pub-group-title">Under Review &amp; In Submission</div>
 
-            <div class="pub-entry">
+            <div class="pub-entry" id="pub-scairl" data-areas="na cp">
               <div class="pub-figure">
                 <a href="images/planning-irl.png" target="_blank"><img src="images/planning-irl.png" alt="State-conditional bounded-foresight inverse reinforcement learning" /></a>
               </div>
               <div class="pub-body">
                 <div class="pub-title">Inverse reinforcement learning with state-dependent foresight for human decision making</div>
+                <div class="pub-areas"><span class="pub-tag">NeuroAI &amp; AI for Neuroscience</span> <span class="pub-tag">Computational Psychiatry</span></div>
                 <div class="pub-authors"><strong>Jinil Kim</strong>, Jinwoo Jeong, Hyeongjun Yun, Min-hwan Oh, Woo-Young Ahn</div>
                 <div class="pub-venue">Under review at the <em>International Conference on Learning Representations (ICLR)</em>. 2027.
                   [<a href="https://arxiv.org/abs/2611.34351" target="_blank" rel="noopener">preprint</a>]
                 </div>
+                <ul class="pub-points">
+                  <li data-area="na">Adversarial IRL with state-dependent foresight raised held-out accuracy by 9 to 10 points over standard AIRL.</li>
+                  <li data-area="cp">Planning-depth measures inferred by IRL correlated with anxiety (STAI) and motor impulsivity (BIS-11).</li>
+                </ul>
               </div>
             </div>
-          </div>
 
-          <div class="pub-group">
-            <div class="pub-group-title">Preprints</div>
+            <div class="pub-entry" id="pub-arousal" data-areas="cn">
+              <div class="pub-figure">
+                <a href="images/cosyne-arousal.png" target="_blank"><img src="images/cosyne-arousal.png" alt="Visual concepts and brain-region contributions to individual arousal predictions" /></a>
+              </div>
+              <div class="pub-body">
+                <div class="pub-title">A framework decomposing individual arousal predictions into visual-concept and neural contributions</div>
+                <div class="pub-areas"><span class="pub-tag">Computational Neuroscience</span></div>
+                <div class="pub-authors"><strong>Jinil Kim</strong>, Jiook Cha</div>
+                <div class="pub-venue">Under review at <em>Computational and Systems Neuroscience (Cosyne)</em>. 2027.</div>
+                <ul class="pub-points">
+                  <li data-area="cn">SAE concepts and brain engrams decompose individual arousal predictions into regional contributions (N = 8).</li>
+                </ul>
+              </div>
+            </div>
 
-            <div class="pub-entry">
+            <div class="pub-entry" id="pub-tddm" data-areas="cp">
               <div class="pub-figure">
                 <a href="images/tddm.png" target="_blank"><img src="images/tddm.png" alt="Time-varying drift diffusion model of social decisions in depression" /></a>
               </div>
               <div class="pub-body">
                 <div class="pub-title">Depressive symptoms are associated with weaker evidence accumulation and greater caution during social decision-making</div>
+                <div class="pub-areas"><span class="pub-tag">Computational Psychiatry</span></div>
                 <div class="pub-authors"><strong>Jinil Kim</strong>, Yuan-Wei Yao</div>
-                <div class="pub-venue"><em>PsyArXiv</em>. 2026.
+                <div class="pub-venue">Submitted to <em>Communications Psychology</em>. 2026.
                   [<a href="https://osf.io/preprints/psyarxiv/npv9f" target="_blank" rel="noopener">preprint</a>]
                 </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="pub-group">
-            <div class="pub-group-title">In Preparation</div>
-
-            <div class="pub-entry">
-              <div class="pub-figure">
-                <a href="images/color-vision.png" target="_blank"><img src="images/color-vision.png" alt="Cortical hue representation geometry in color vision deficiency" /></a>
-              </div>
-              <div class="pub-body">
-                <div class="pub-title">Preserved categorical identification with impaired hue interpolation in color vision deficiency motivates a cortically derived correction filter</div>
-                <div class="pub-authors"><strong>Jinil Kim</strong>, Albert Minkue Cho, Jungwoo Seo, Jiook Cha</div>
-              </div>
-            </div>
-          </div>
-
-          <div class="pub-group">
-            <div class="pub-group-title">Conference Presentations</div>
-
-            <div class="pub-entry no-figure">
-              <div class="pub-body">
-                <div class="pub-title">fMRI Decoding Reveals Intact Neural Color Representations in Color Vision Deficiency</div>
-                <div class="pub-authors"><strong>Jinil Kim</strong>, Minkue Cho, Jungwoo Seo, Jiook Cha</div>
-                <div class="pub-venue"><em>OHBM 2026 Annual Meeting</em>, Bordeaux, France. 2026. <span class="pub-tag">Poster</span></div>
+                <ul class="pub-points">
+                  <li data-area="cp">A DDM related depressive symptoms to weaker evidence accumulation and greater decision caution (N = 351).</li>
+                  <li data-area="cp">An exploratory time-varying DDM (tDDM) suggested later integration of reward-emotion information.</li>
+                </ul>
               </div>
             </div>
           </div>
@@ -851,23 +992,44 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </div>
         </section>
 
-        <!-- Teaching -->
-        <section id="teaching">
-          <h2>Teaching</h2>
+        <!-- Services -->
+        <section id="services">
+          <h2>Services</h2>
+
+          <h3 class="subsection">Teaching Assistant</h3>
           <div class="grid">
             <div class="card">
               <div class="row">
-                <div><span class="title">Teaching Assistant, Basic Computing (English)</span> · Seoul National University</div>
+                <div><span class="title">Basic Computing (English)</span> · Seoul National University</div>
                 <div class="subtle">Mar 2026</div>
               </div>
             </div>
             <div class="card">
               <div class="row">
-                <div><span class="title">Teaching Assistant, Basic Computing (Korean)</span> · Seoul National University</div>
+                <div><span class="title">Basic Computing (Korean)</span> · Seoul National University</div>
                 <div class="subtle">Sep 2025</div>
               </div>
             </div>
+          </div>
 
+          <h3 class="subsection">Reviewer</h3>
+          <div class="grid">
+            <div class="card">
+              <div class="row">
+                <div><span class="title">NeurIPS 2026 Workshop on Foundation Models for the Brain and Body</span></div>
+                <div class="subtle">2026</div>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="subsection">Volunteer</h3>
+          <div class="grid">
+            <div class="card">
+              <div class="row">
+                <div><span class="title">International Conference on Machine Learning (ICML)</span></div>
+                <div class="subtle">2026</div>
+              </div>
+            </div>
           </div>
         </section>
       </main>
@@ -929,6 +1091,51 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         newsToggle.setAttribute('aria-expanded', String(!collapsed));
       });
     }
+
+    // Publications: filter entries and their points by research area
+    // In "All" the points are folded behind a "More" button; in an area they are shown
+    function setPoints(entry, open) {
+      const list = entry.querySelector('.pub-points');
+      const more = entry.querySelector('.pub-more');
+      list.hidden = !open;
+      more.textContent = open ? 'Less' : 'More';
+      more.setAttribute('aria-expanded', String(open));
+    }
+    document.querySelectorAll('.pub-entry').forEach(entry => {
+      const list = entry.querySelector('.pub-points');
+      const more = document.createElement('button');
+      more.type = 'button';
+      more.className = 'pub-more';
+      list.id = `${entry.id}-points`;
+      more.setAttribute('aria-controls', list.id);
+      list.before(more);
+      more.addEventListener('click', () => setPoints(entry, list.hidden));
+    });
+    const filterBar = document.querySelector('.pub-filters');
+    const filterButtons = document.querySelectorAll('.pub-filter');
+    function setFilter(area) {
+      filterButtons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === area)));
+      document.querySelectorAll('.pub-entry').forEach(entry => {
+        entry.hidden = area !== 'all' && !entry.dataset.areas.split(' ').includes(area);
+        entry.querySelector('.pub-more').hidden = area !== 'all';
+        setPoints(entry, area !== 'all');
+      });
+      document.querySelectorAll('.pub-points li').forEach(li => {
+        li.hidden = area !== 'all' && li.dataset.area !== area;
+      });
+      document.querySelectorAll('.pub-group').forEach(group => {
+        group.hidden = !group.querySelector('.pub-entry:not([hidden])');
+      });
+      updateActive();
+    }
+    filterBar.hidden = false;
+    filterButtons.forEach(b => b.addEventListener('click', () => setFilter(b.dataset.filter)));
+    // Links to a paper from the interests list must reach it even when it is filtered out
+    document.querySelectorAll('.interest-list a').forEach(link => link.addEventListener('click', () => {
+      setFilter('all');
+      setPoints(document.querySelector(link.getAttribute('href')), true);
+    }));
+    setFilter('all');
   </script>
 </body>
 </html>
