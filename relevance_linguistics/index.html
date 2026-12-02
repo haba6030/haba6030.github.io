@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TKTQM6S6');</script>
+<!-- End Google Tag Manager -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Relevance in the Conjunction Fallacy | SNU Linguistics</title>
+<meta name="description" content="Six open-weight language models show a relevance-driven conjunction effect, carry a linear relevance component, and shift the fallacy when it is edited (4 of 6 models)." />
+
+<!-- ============================================================= -->
+<!--  Link-preview cards (Open Graph + Twitter). og:image MUST be   -->
+<!--  an absolute URL and must resolve on the DEPLOYED site.        -->
+<!-- ============================================================= -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Jinil Kim" />
+<meta property="og:url" content="https://haba6030.github.io/relevance_linguistics/" />
+<meta property="og:title" content="Conversational Relevance in the Conjunction Fallacy Is Represented Independently in Language Models" />
+<meta property="og:description" content="Linguistics for AI, AI for linguistics. Department of Linguistics, Seoul National University." />
+<meta property="og:image" content="https://haba6030.github.io/relevance_linguistics/figures/conjunction_fallacy_pipeline.png" />
+<meta property="og:image:secure_url" content="https://haba6030.github.io/relevance_linguistics/figures/conjunction_fallacy_pipeline.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1688" />
+<meta property="og:image:height" content="887" />
+<meta property="og:image:alt" content="The Linda problem, the three signals (posterior, confirmation, relevance), and the conjunction fallacy." />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Conversational Relevance in the Conjunction Fallacy Is Represented Independently in Language Models" />
+<meta name="twitter:description" content="Linguistics for AI, AI for linguistics. Department of Linguistics, Seoul National University." />
+<meta name="twitter:image" content="https://haba6030.github.io/relevance_linguistics/figures/conjunction_fallacy_pipeline.png" />
+<meta name="twitter:image:alt" content="The Linda problem, the three signals (posterior, confirmation, relevance), and the conjunction fallacy." />
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg1: #ffffff;
+    --bg2: #f4f6fb;
+    --card: #ffffff;
+    --card-border: rgba(15, 23, 42, 0.12);
+    --text: #12151b;
+    --muted: #5a6472;
+    --accent: #3b6fe0;
+    /* isoluminant hue ring — nods to the 8-hue stimulus set */
+    --h1: #ff5a5f; --h2: #ff9f43; --h3: #ffd23f;
+    --h4: #4cd97b; --h5: #22d3ee; --h6: #5b8cff;
+    --h7: #a678ff; --h8: #ff6ad5;
+  }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    min-height: 100dvh;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    background:
+      radial-gradient(1000px 520px at 50% -12%, #eef2fb 0%, transparent 60%),
+      linear-gradient(180deg, var(--bg1), var(--bg2));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: max(24px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom));
+    gap: 28px;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 560px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+
+  /* ---- Hero figure ---- */
+  .hero-fig {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 16px;
+    border: 1px solid var(--card-border);
+    box-shadow: 0 6px 22px rgba(15,23,42,.10);
+    background: #fff;
+  }
+
+  /* ---- Header ---- */
+  header { text-align: center; }
+
+  .badge {
+    display: inline-block;
+    font-size: 12px; letter-spacing: .14em; text-transform: uppercase;
+    color: var(--muted);
+    border: 1px solid var(--card-border);
+    border-radius: 999px;
+    padding: 5px 12px;
+    margin-bottom: 14px;
+  }
+
+  h1 {
+    font-size: clamp(20px, 5.2vw, 28px);
+    line-height: 1.28;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  .subtitle {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: clamp(13px, 3.4vw, 15px);
+    line-height: 1.5;
+  }
+  .author { margin-top: 6px; color: var(--text); font-weight: 600; font-size: 15px; }
+  .venue {
+    margin-top: 8px;
+    display: inline-block;
+    color: var(--muted);
+    font-size: 12.5px;
+    line-height: 1.45;
+    border: 1px solid var(--card-border);
+    border-radius: 999px;
+    padding: 5px 12px;
+  }
+
+  /* ---- Buttons ---- */
+  nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .btn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 8px;
+    text-decoration: none;
+    color: var(--text);
+    background: var(--card);
+    border: 1px solid var(--card-border);
+    border-radius: 18px;
+    padding: 20px 18px;
+    min-height: 108px;
+    box-shadow: 0 1px 2px rgba(15,23,42,.05), 0 6px 18px rgba(15,23,42,.06);
+    transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .btn:hover, .btn:focus-visible {
+    transform: translateY(-3px);
+    border-color: rgba(59,111,224,.45);
+    box-shadow: 0 4px 10px rgba(15,23,42,.08), 0 14px 30px rgba(15,23,42,.10);
+    outline: none;
+  }
+  .btn:active { transform: translateY(-1px) scale(.99); }
+
+  .btn .ico {
+    width: 40px; height: 40px;
+    border-radius: 12px;
+    display: grid; place-items: center;
+    color: #fff;
+  }
+  .btn .ico svg { width: 22px; height: 22px; display: block; }
+  .btn .label { font-size: 16px; font-weight: 650; }
+  .btn .hint { font-size: 12px; color: var(--muted); }
+
+  .ico-talk     { background: linear-gradient(135deg, var(--h1), var(--h2)); }
+  .ico-github   { background: linear-gradient(135deg, #24292f, #57606a); }
+  .ico-code     { background: linear-gradient(135deg, var(--h4), var(--h5)); }
+  .ico-homepage { background: linear-gradient(135deg, var(--h6), var(--h7)); }
+  .ico-linkedin { background: linear-gradient(135deg, #0a66c2, #378fe9); }
+
+  .btn .txt { display: flex; flex-direction: column; gap: 4px; }
+  .btn-wide { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: flex-start;
+              gap: 14px; min-height: 84px; }
+
+
+  @media (max-width: 380px) {
+    nav { grid-template-columns: 1fr; }
+    .btn { min-height: 84px; flex-direction: row; align-items: center; }
+  }
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TKTQM6S6"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+  <div class="wrap">
+    <img class="hero-fig" src="./figures/conjunction_fallacy_pipeline.png"
+         alt="The Linda problem, the three signals (posterior, confirmation, relevance), and the conjunction fallacy." />
+    <header>
+      <div class="badge">SNU Linguistics · Poster</div>
+      <h1>Conversational Relevance in the Conjunction Fallacy Is Represented Independently in Language Models</h1>
+      <p class="author">Jinil Kim (Seoul National University) · Jaejun Ryu (KAIST AI)</p>
+      <p class="venue">Department of Linguistics, Seoul National University</p>
+    </header>
+
+    <nav aria-label="Project links">
+      <a class="btn btn-wide" href="https://haba6030.github.io" target="_blank" rel="noopener">
+        <span class="ico ico-homepage" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5 10v10h14V10"/><rect x="9.5" y="13" width="5" height="7"/></svg>
+        </span>
+        <span class="txt"><span class="label">Homepage</span><span class="hint">Jinil Kim</span></span>
+      </a>
+      <a class="btn" href="https://github.com/haba6030/cf-relevance-release" target="_blank" rel="noopener">
+        <span class="ico ico-github" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg>
+        </span>
+        <span class="txt"><span class="label">GitHub</span><span class="hint">Code &amp; data</span></span>
+      </a>
+      <a class="btn" href="mailto:haba6030@snu.ac.kr?subject=Question%20about%20your%20poster">
+        <span class="ico ico-talk" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M4 7.5l8 6 8-6"/></svg>
+        </span>
+        <span class="txt"><span class="label">Email</span><span class="hint">Questions are welcome</span></span>
+      </a>
+    </nav>
+
+  </div>
+</body>
+</html>
